@@ -102,7 +102,7 @@ a.home-link:hover {
 }
 
 .hello span {
-  position: absolute;
+  position: none;
   top: 0;
   left: 0;
   max-width: 95vw;
@@ -141,7 +141,7 @@ a.home-link:hover {
   font-size: 40vh;
 
   @media screen and (max-width: 1200px) {
-    font-size: 12vh;
+    font-size: 12.75vh;
   }
 }
 
