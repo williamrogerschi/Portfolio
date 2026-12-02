@@ -49,7 +49,7 @@ const Work = () => {
                         <div className="work-container">
                             <div className='work-img-wrapper'>
                                 <div className='work-title-wrapper'>
-                                    <p className="work-li"><span className='title'>Strava API </span></p>
+                                    <p className="work-li"><span className='title'>Cycling API</span></p>
                                     <div className='work-p-container'>
                                         <p className='work-li-p'>Stats.Rides.Community.</p>
                                         <p className='work-li-p'>Tech Stack: HTML ◍ CSS ◍ JavaScript</p>
@@ -57,7 +57,7 @@ const Work = () => {
                                 </div>
                                 <div className='project-img-wrapper'>
                                     <div className='project-img-container'>
-                                        <a href="https://strava-api.netlify.app/" target='_blank' ><img className='project-img' src='./strava-grainy-2.png' /></a>
+                                        <a href="https://strava-api.netlify.app/" target='_blank' ><img className='project-img' src='./attaquer-grainy.jpg' /></a>
                                     </div>
                                 </div>
                             </div>
