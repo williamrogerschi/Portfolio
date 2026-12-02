@@ -102,7 +102,7 @@ a.home-link:hover {
 }
 
 .hello span {
-  position: none;
+  position: relative;
   top: 0;
   left: 0;
   max-width: 95vw;
