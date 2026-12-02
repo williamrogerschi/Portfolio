@@ -57,7 +57,7 @@ const Work = () => {
                                 </div>
                                 <div className='project-img-wrapper'>
                                     <div className='project-img-container'>
-                                        <a href="https://strava-api.netlify.app/" target='_blank' ><img className='project-img' src='./attaquer-grainy.jpg' /></a>
+                                        <a href="https://cycling-api.netlify.app/" target='_blank' ><img className='project-img' src='./attaquer-grainy.jpg' /></a>
                                     </div>
                                 </div>
                             </div>
