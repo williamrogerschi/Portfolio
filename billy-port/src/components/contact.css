@@ -164,7 +164,7 @@ ul {
   padding-top: 0.8rem;
 
   @media screen and (max-width: 1200px) {
-    padding-top: 1.5rem;
+    padding-top: 1rem;
   }
 }
 

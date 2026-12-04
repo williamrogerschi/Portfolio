@@ -48,10 +48,10 @@ const About = () => {
                                 </div>
                             </div>
 
-        <div className='resume-btn-container'>
-                            <div className='resume-btn-wrapper'>
-                                <a href='https://drive.google.com/file/d/1N5YG8noAxEihHPyu8D1mGjXPN0CNLlCi/view?usp=sharing' target='_blank' className='resume-btn'>Resume</a>
-                            </div>
+                            <div className='resume-btn-container'>
+                                <div className='resume-btn-wrapper'>
+                                    <a href='https://drive.google.com/file/d/1N5YG8noAxEihHPyu8D1mGjXPN0CNLlCi/view?usp=sharing' target='_blank' className='resume-btn'>Resume</a>
+                                </div>
                             </div>
                         </div>
                     </div>
